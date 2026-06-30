@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0081/SBCK/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0081_SBCK_004-1a}
+metadata:
+  title: 李羣玉詩集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-11 08:38:01.088964'
+  source:
+    repository: kanripo
+    path: KR4c0081/KR4c0081_004.txt
+hash: sha256:e98f011de5eb4f6bf84e13f975f9c795761ed449f123ddc32adf35d5cb7cfcee

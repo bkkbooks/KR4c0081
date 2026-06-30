@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0081/WYG/v1/markers/4
+seq: 4
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0081_WYG_004-bkkkrnewl1}
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0081_WYG_004-bkkkrnewl2}
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0081_WYG_004-bkkkrnewl3}
+  - {type: line-break, offset: 0, content: '', id: KR4c0081_WYG_004-1a01}
+  - {type: 'kr:newline', offset: 1, content: '
+
+      ', id: KR4c0081_WYG_004-bkkkrnewl4}
+  back: []
+hash: sha256:0a7aefeec7f6a7f90e29a5af90587d8dc30d7097d61637f5c09f17f4fed02e25

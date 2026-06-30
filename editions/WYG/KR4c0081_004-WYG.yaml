@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4c0081/WYG/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽
+  hash: sha256:02a609c6a6fc8af83b4c1a60fd61cc296ac80468ffaa1a322e3387b4e1959a3a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4c0081_WYG_004-1a, image: WYG1083/WYG1083-0022a.png}
+metadata:
+  title: 李羣玉詩集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:38:01.088964'
+  source:
+    repository: kanripo
+    path: KR4c0081/KR4c0081_004.txt
+hash: sha256:7b1bd4b4ba07cd23fdfe2f65bf926c30d3e3104ad635763bfebb481072abf583

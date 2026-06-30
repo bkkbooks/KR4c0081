@@ -1,0 +1,12 @@
+canonical_identifier: bkk:krp/KR4c0081/bkk/v1/markers/4
+seq: 4
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4c0081_krp_004-bkkkrnewl1}
+  - {type: variant, offset: 0, length: 0, content: '', WYG: 欽}
+  - {type: page-break, offset: 0, content: '', id: KR4c0081_WYG_004-1a, image: WYG1083/WYG1083-0022a.png}
+  back: []
+hash: sha256:55dc706ba5dcc2d23e2ff3f36195e5c7f7c55c108b7ff6dcf5347e27cb9613f8
