@@ -72,6 +72,7 @@ markers:
       ', id: KR4c0081_krp_005-bkkkrnewl9}
   - {type: line-break, offset: 108, content: '', id: KR4c0081_SBCK_005-1a10}
   - {type: punctuation, offset: 121, content: (, id: KR4c0081_krp_005-bkkpn1}
+  - {type: voice, offset: 121, length: 9, name: note, id: n1}
   - {type: punctuation, offset: 126, content: /, id: KR4c0081_krp_005-bkkpn2}
   - {type: variant, offset: 126, length: 1, content: 兮, SBCK: 􅀆}
   - {type: variant, offset: 129, length: 1, content: 郷, WYG: 鄉}
@@ -121,6 +122,7 @@ markers:
   - {type: indent, offset: 199, content: 　　　, id: KR4c0081_krp_005-bkkind4}
   - {type: punctuation, offset: 203, content: (, id: KR4c0081_krp_005-bkkpn4}
   - {type: variant, offset: 203, length: 4, content: 時有除拜, WYG: ''}
+  - {type: voice, offset: 203, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 207, content: ), id: KR4c0081_krp_005-bkkpn5}
   - {type: 'kr:newline', offset: 207, content: '
 
@@ -621,4 +623,4 @@ markers:
 
       ', id: KR4c0081_krp_005-bkkkrnewl99}
   back: []
-hash: sha256:1e3f30bba3b285b25dfa6ff6bd5f60fc40c9b0229dde9256d2e36112b01a2ec1
+hash: sha256:adfa7e72b49fe3cb0bedf257e5aa9c46cde677e5144681ff563c6f4203853edd
